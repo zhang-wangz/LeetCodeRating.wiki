@@ -1,1 +1,4 @@
-Welcome to the LeetCodeRating wiki!
+> 迭代
+1. 迭代时增加其他页面删除部分功能
+2. 插件描述需要更新problems部分
+...
